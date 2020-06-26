@@ -151,7 +151,7 @@ insert into productTable(name, category, price, manufacturer, unitInStock, descr
 
 # Rest API Method
 
-#### :round_pushpin: Main URL: http://localhost:9090/api/v1/
+#### :information_source: Main URL: http://localhost:9090/api/v1/
 
 | HTTP Method | URL | Operation |
 |:---|:---|:---|
